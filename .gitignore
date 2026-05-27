@@ -27,3 +27,7 @@ DerivedData
 #Pods/
 
 .DS_Store
+
+# Build artifacts
+.pnpm-store
+dist
